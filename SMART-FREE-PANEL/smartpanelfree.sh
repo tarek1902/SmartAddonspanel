@@ -1,7 +1,7 @@
 #!/bin/sh
 #
 
-wget -O /tmp/smartpanelfree.tar.gz "https://gitlab.com/hanfy1971/panel-free/-/raw/main/smartpanelfree/smartpanelfree.tar.gz"  
+wget -O /tmp/smartpanelfree.tar.gz "https://raw.githubusercontent.com/tarek1902/SmartAddonspanel/refs/heads/main/SMART-FREE-PANEL/smartpanelfree.tar.gz"  
 
 tar -xzf /tmp/smartpanelfree.tar.gz -C /
 
