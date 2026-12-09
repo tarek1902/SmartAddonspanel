@@ -170,7 +170,7 @@ class smartpanelfree(Screen):
      ],
             "Plugins": [
                 ("ArabicSavior", "wget http://dreambox4u.com/emilnabil237/plugins/ArabicSavior/installer.sh -O - | /bin/sh"),             
-                ("EPG-Pro-mizouh", "wget https://raw.githubusercontent.com/tarek1902/EPG-Pro-mizouh/refs/heads/main/IPK-DB.sh -O - | /bin/sh"),               
+                ("EPG-Pro-mizouh", "wget https://raw.githubusercontent.com/mizouh1984/epg-pro-mizouh1984/main/installer.sh -O - | /bin/sh"),               
           ("Acherone", "wget https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/acherone/installer.sh -O - | /bin/sh"),
           ("Advanced-Screen-Shot", "wget https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/advancedscreenshot/advancedscreenshot.sh -O - | /bin/sh"),   
             ("Alajre", "wget https://dreambox4u.com/emilnabil237/plugins/alajre/installer.sh -O - | /bin/sh"),
