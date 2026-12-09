@@ -1,15 +1,42 @@
 #!/bin/sh
-#
 
-wget -O /tmp/smartpanelfree.tar.gz "https://raw.githubusercontent.com/tarek1902/SmartAddonspanel/refs/heads/main/SMART-FREE-PANEL/smartpanelfree.tar.gz"  
+PLUGIN_DIR="/usr/lib/enigma2/python/Plugins/Extensions/smartpanelfree"
+BASE_URL="https://raw.githubusercontent.com/tarek1902/SmartAddonspanel/refs/heads/main/SMART-FREE-PANEL/SMART/"
 
-tar -xzf /tmp/smartpanelfree.tar.gz -C /
+echo "========================================="
+echo "    Installing smartpanelfree..."
+echo "========================================="
 
-wait
+# حذف المجلد القديم لضمان نظافة التثبيت
+rm -rf "$PLUGIN_DIR"
 
-rm -f /tmp/smartpanelfree.tar.gz
-echo "   UPLOADED BY  >>>>   TAREK_HANFY "   
-sleep 4;                                                                                                                  
-echo ". >>>>         RESTARING     <<<<"
-"**********************************************************************************"
+# إنشاء كافة المجلدات والهيكلية الأساسية والفرعية للصور والأقسام
+mkdir -p "$PLUGIN_DIR"
+mkdir -p "$PLUGIN_DIR/icons"
+echo "Downloading plugin core files..."
+wget -O "$PLUGIN_DIR/plugin.py" "$BASE_URL/plugin.py"
+wget -O "$PLUGIN_DIR/plugin.pycy" "$BASE_URL/plugin.pyc"
+wget -O "$PLUGIN_DIR/icon.png" "$BASE_URL/icon.png"
+wget -O "$PLUGIN_DIR/__init__.py" "$BASE_URL/__init__.py"
+wget -O "$PLUGIN_DIR/__init__.pyc" "$BASE_URL/__init__.pyc"
+
+echo "Downloading section icons..."
+wget -O "$PLUGIN_DIR/icons/background.png" "$BASE_URL/icons/background.png"
+wget -O "$PLUGIN_DIR/icons/checked.png" "$BASE_URL/icons/checked.png"
+wget -O "$PLUGIN_DIR/icons/unchecked.png" "$BASE_URL/icons/unchecked.png"
+
+
+# تنظيف ملفات البايثون المؤقتة
+find "$PLUGIN_DIR" -name "*.pyc" -delete 2>/dev/null
+find "$PLUGIN_DIR" -name "__pycache__" -exec rm -rf {} \; 2>/dev/null
+
+# منح الصلاحيات الكاملة
+chmod -R 755 "$PLUGIN_DIR"
+
+sync
+
+echo "Restarting Enigma2..."
+sleep 2
+killall -9 enigma2
+
 exit 0
