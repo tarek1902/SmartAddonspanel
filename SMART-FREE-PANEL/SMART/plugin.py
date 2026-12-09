@@ -19,9 +19,9 @@ from Screens.Standby import TryQuitMainloop
 config.plugins.smartpanelfree = ConfigSubsection()
 
 PLUGIN_ICON = "icon.png"
-PLUGIN_VERSION = "7.0.0"
+PLUGIN_VERSION = "7.0.1"
 VERSION_URL = "https://raw.githubusercontent.com/tarek1902/SmartAddonspanel/refs/heads/main/SMART-FREE-PANEL/version.txt"
-UPDATE_SCRIPT_URL = "....................................................."
+UPDATE_SCRIPT_URL = "https://raw.githubusercontent.com/tarek1902/SmartAddonspanel/refs/heads/main/SMART-FREE-PANEL/HH.sh"
 
 class InstallProgressScreen(Screen):
     skin = """
