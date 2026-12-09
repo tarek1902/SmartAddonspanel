@@ -1,6 +1,6 @@
 #!/bin/sh
 
-PLUGIN_DIR="/usr/lib/enigma2/python/Plugins/Extensions/Tarek-panel"
+PLUGIN_DIR="/usr/lib/enigma2/python/Plugins/Extensions/smartpanelfree"
 BASE_URL="https://raw.githubusercontent.com/tarek1902/MohamedStore/refs/heads/main"
 
 echo "========================================="
