@@ -19,17 +19,17 @@ from Screens.Standby import TryQuitMainloop
 config.plugins.smartpanelfree = ConfigSubsection()
 
 PLUGIN_ICON = "icon.png"
-PLUGIN_VERSION = "7.0.0"
+PLUGIN_VERSION = "7.0.1"
 VERSION_URL = "https://raw.githubusercontent.com/tarek1902/SmartAddonspanel/refs/heads/main/SMART-FREE-PANEL/version.txt"
-UPDATE_SCRIPT_URL = "....................................................."
+UPDATE_SCRIPT_URL = "https://raw.githubusercontent.com/tarek1902/SmartAddonspanel/refs/heads/main/SMART-FREE-PANEL/HH.sh"
 
 class InstallProgressScreen(Screen):
     skin = """
     <screen name="InstallProgressScreen" position="center,center" size="700,200" title="Installing...">
         <widget name="progress" position="10,30" size="680,20" backgroundColor="#404040" />
         <widget name="status" position="10,60" size="680,100" font="Regular;22" transparent="1" />
-        <widget name="percentage" position="10,150" size="680,20" font="Regular;24" halign="right" />
-        <widget name="key_red" position="250,160" size="200,30" font="Bold;24" halign="center" backgroundColor="#FF0000" foregroundColor="#FFFFFF" />
+        <widget name="percentage" position="10,150" size="680,20" font="Regular;22" halign="right" />
+        <widget name="key_red" position="250,160" size="200,30" font="Bold;22" halign="center" backgroundColor="#FF0000" foregroundColor="#f2b1d3" />
     </screen>
     """
 
@@ -101,7 +101,7 @@ class smartpanelfree(Screen):
     skin = """
     <screen name="smartpanelfree" position="left,center" size="1920,1080" title="Ssmartpanelfree By TAREK HANFY">
         <ePixmap position="0,0" size="1920,1080" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/smartpanelfree/icons/background.png" zPosition="-1" />
-        <widget name="main_menu" position="30,60" size="500,900" scrollbarMode="showOnDemand" itemHeight="70" foregroundColor="#FFD700" font="Bold;40" flags="RT_HALIGN_LEFT" />
+        <widget name="main_menu" position="30,60" size="500,900" scrollbarMode="showOnDemand" itemHeight="60" foregroundColor="#ebb61a" font="Bold;32" flags="RT_HALIGN_LEFT" />
         <widget source="sub_menu" render="Listbox" position="560,50" size="650,900" scrollbarMode="showOnDemand" transparent="0">
             <convert type="TemplatedMultiContent">
                 {"template": [
@@ -114,20 +114,20 @@ class smartpanelfree(Screen):
                 }
             </convert>
         </widget>
-        <widget name="status" position="30,965" size="1080,40" font="Regular;30" halign="center" backgroundColor="#303030" />
-        <widget name="key_green" position="30,1010" size="376,55" font="Bold;28" halign="center" backgroundColor="#1F771F" />
+        <widget name="status" position="30,965" size="1080,40" font="Regular;30" halign="center" backgroundColor="#663232" />
+        <widget name="key_green" position="30,1010" size="376,55" font="Bold;28" halign="center" backgroundColor="#2be80e" />
         <widget name="key_yellow" position="427,1010" size="376,55" font="Bold;28" halign="center" backgroundColor="#FFC000" />
         <widget name="key_blue" position="824,1010" size="376,55" font="Bold;28" halign="center" backgroundColor="#13389F" />
-        <widget name="python_version" position="1300,960" size="600,50" font="Regular;35" halign="center" backgroundColor="#423C3D" foregroundColor="#C12869" />
+        <widget name="python_version" position="1300,960" size="600,50" font="Regular;35" halign="center" backgroundColor="#d6818f" foregroundColor="#C12869" />
         <widget source="session.VideoPicture" render="Pig" position="1280,60" size="600,350" zPosition="1" backgroundColor="#ff000000" />
-        <widget name="receiver_model" position="1300,420" size="600,50" font="Regular;35" halign="center" backgroundColor="#423C3D" foregroundColor="#EE9A4D" />
-        <widget name="image_type" position="1300,480" size="600,50" font="Regular;35" halign="center" backgroundColor="#423C3D" foregroundColor="#FFFFFF" />
-        <widget name="image_version" position="1300,540" size="600,50" font="Regular;35" halign="center" backgroundColor="#423C3D" foregroundColor="#FFFFFF" />
-        <widget name="cpu_info" position="1300,600" size="600,50" font="Regular;35" halign="center" backgroundColor="#423C3D" foregroundColor="#FFFFFF" />
-        <widget name="memory_info" position="1300,660" size="600,50" font="Regular;35" halign="center" backgroundColor="#423C3D" foregroundColor="#EE9A4D" />
-        <widget name="storage_info" position="1300,720" size="600,50" font="Regular;35" halign="center" backgroundColor="#423C3D" foregroundColor="#FFFFFF" />
-        <widget name="mount_info" position="1300,780" size="600,50" font="Regular;35" halign="center" backgroundColor="#423C3D" foregroundColor="#C12869" />
-        <widget name="ip_address" position="1300,840" size="600,55" font="Regular;35" halign="center" backgroundColor="#423C3D" foregroundColor="#FFFFFF" />
+        <widget name="receiver_model" position="1300,420" size="600,50" font="Regular;35" halign="center" backgroundColor="#281aeb" foregroundColor="#EE9A4D" />
+        <widget name="image_type" position="1300,480" size="600,50" font="Regular;35" halign="center" backgroundColor="#1aebcf" foregroundColor="#211c1f" />
+        <widget name="image_version" position="1300,540" size="600,50" font="Regular;35" halign="center" backgroundColor="#19380b" foregroundColor="#FFFFFF" />
+        <widget name="cpu_info" position="1300,600" size="600,50" font="Regular;35" halign="center" backgroundColor="#45054f" foregroundColor="#FFFFFF" />
+        <widget name="memory_info" position="1300,660" size="600,50" font="Regular;35" halign="center" backgroundColor="#4f0805" foregroundColor="#EE9A4D" />
+        <widget name="storage_info" position="1300,720" size="600,50" font="Regular;35" halign="center" backgroundColor="#054f4b" foregroundColor="#FFFFFF" />
+        <widget name="mount_info" position="1300,780" size="600,50" font="Regular;35" halign="center" backgroundColor="#69becf" foregroundColor="#211c1f" />
+        <widget name="ip_address" position="1300,840" size="600,55" font="Regular;35" halign="center" backgroundColor="#e35f30" foregroundColor="#FFFFFF" />
         <widget name="internet_status" position="1300,900" size="600,50" font="Regular;35" halign="center" backgroundColor="#423C3D" foregroundColor="#EE9A4C" />
     </screen>
     """
@@ -145,11 +145,11 @@ class smartpanelfree(Screen):
         
         ],
         "Panels": [
-          ("updateSMART-PANEL", "wget https://raw.githubusercontent.com/tarek1902/SmartAddonspanel/refs/heads/main/SMART-FREE-PANEL/smartpanelfree.sh -O - | /bin/sh"),  
+          ("Online4Tech-Panel", "wget https://raw.githubusercontent.com/online4tech/Online4Tech-Panel1/refs/heads/main/install.sh -O - | /bin/sh"),  
          ("Ajpanel", "wget http://dreambox4u.com/emilnabil237/plugins/ajpanel/installer1.sh -O - | /bin/sh"),
          ("Free-Panel", "wget http://gitlab.com/hanfy1971/plugin/-/raw/main/EMAILPANEL/Free-Panel.sh -O - | /bin/sh"),
-         ("panel-tarek", "wget http://gitlab.com/hanfy1971/plugin/-/raw/main/MohamedStore-panel/panel-tarek.sh -O - | /bin/sh"),
-         ("MohamedStore", "wget http://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/refs/heads/main/install.sh -O - | /bin/sh"),
+         ("tarek-panel", "wget https://raw.githubusercontent.com/tarek1902/MohamedStore/refs/heads/main/install.sh -O - | /bin/sh"),
+         ("AddonsDownloader", "wget https://raw.githubusercontent.com/Arian7s/AddonsDownloader/refs/heads/main/installer.sh -O - | /bin/sh"),
          ("ELISATPANEL", "wget http://gitlab.com/hanfy1971/plugin/-/raw/main/ELISATPANEL/installer-new.sh -O - | /bin/sh"),
         ("AjPanel Custom Menu All Panels", "wget https://dreambox4u.com/emilnabil237/plugins/ajpanel/emil-panel-all.sh -O - | /bin/sh"),
         ("Panel Lite By Emil Nabil", "wget https://dreambox4u.com/emilnabil237/plugins/ajpanel/new/emil-panel-lite.sh -O - | /bin/sh"),
@@ -169,7 +169,8 @@ class smartpanelfree(Screen):
         ("TvAddon-Panel", "wget https://dreambox4u.com/emilnabil237/plugins/tvaddon/installer.sh -O - | /bin/sh"),
      ],
             "Plugins": [
-                ("ArabicSavior", "wget http://dreambox4u.com/emilnabil237/plugins/ArabicSavior/installer.sh -O - | /bin/sh"),
+                ("ArabicSavior", "wget http://dreambox4u.com/emilnabil237/plugins/ArabicSavior/installer.sh -O - | /bin/sh"),             
+                ("EPG-Pro-mizouh", "wget https://raw.githubusercontent.com/tarek1902/EPG-Pro-mizouh/refs/heads/main/IPK-DB.sh -O - | /bin/sh"),               
           ("Acherone", "wget https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/acherone/installer.sh -O - | /bin/sh"),
           ("Advanced-Screen-Shot", "wget https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/advancedscreenshot/advancedscreenshot.sh -O - | /bin/sh"),   
             ("Alajre", "wget https://dreambox4u.com/emilnabil237/plugins/alajre/installer.sh -O - | /bin/sh"),
