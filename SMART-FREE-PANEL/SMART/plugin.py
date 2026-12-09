@@ -149,7 +149,7 @@ class smartpanelfree(Screen):
          ("Ajpanel", "wget http://dreambox4u.com/emilnabil237/plugins/ajpanel/installer1.sh -O - | /bin/sh"),
          ("Free-Panel", "wget http://gitlab.com/hanfy1971/plugin/-/raw/main/EMAILPANEL/Free-Panel.sh -O - | /bin/sh"),
          ("tarek-panel", "wget https://raw.githubusercontent.com/tarek1902/MohamedStore/refs/heads/main/install.sh -O - | /bin/sh"),
-         ("MohamedStore", "wget http://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/refs/heads/main/install.sh -O - | /bin/sh"),
+         ("AddonsDownloader", "wget https://raw.githubusercontent.com/Arian7s/AddonsDownloader/refs/heads/main/installer.sh -O - | /bin/sh"),
          ("ELISATPANEL", "wget http://gitlab.com/hanfy1971/plugin/-/raw/main/ELISATPANEL/installer-new.sh -O - | /bin/sh"),
         ("AjPanel Custom Menu All Panels", "wget https://dreambox4u.com/emilnabil237/plugins/ajpanel/emil-panel-all.sh -O - | /bin/sh"),
         ("Panel Lite By Emil Nabil", "wget https://dreambox4u.com/emilnabil237/plugins/ajpanel/new/emil-panel-lite.sh -O - | /bin/sh"),
