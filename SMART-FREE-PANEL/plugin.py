@@ -19,7 +19,7 @@ from Screens.Standby import TryQuitMainloop
 config.plugins.smartpanelfree = ConfigSubsection()
 
 PLUGIN_ICON = "icon.png"
-PLUGIN_VERSION = "7.0.1"
+PLUGIN_VERSION = "7.0.2"
 VERSION_URL = "https://raw.githubusercontent.com/tarek1902/SmartAddonspanel/refs/heads/main/SMART-FREE-PANEL/version.txt"
 UPDATE_SCRIPT_URL = "https://raw.githubusercontent.com/tarek1902/SmartAddonspanel/refs/heads/main/SMART-FREE-PANEL/HH.sh"
 
@@ -150,6 +150,7 @@ class smartpanelfree(Screen):
          ("Free-Panel", "wget http://gitlab.com/hanfy1971/plugin/-/raw/main/EMAILPANEL/Free-Panel.sh -O - | /bin/sh"),
          ("tarek-panel", "wget https://raw.githubusercontent.com/tarek1902/MohamedStore/refs/heads/main/install.sh -O - | /bin/sh"),
          ("AddonsDownloader", "wget https://raw.githubusercontent.com/Arian7s/AddonsDownloader/refs/heads/main/installer.sh -O - | /bin/sh"),
+         ("THAMER-PANEL", "wget  https://raw.githubusercontent.com/tarek1902/THAMER-PANEL/refs/heads/main/thamer%20panelsh -O - | /bin/sh"),
          ("ELISATPANEL", "wget http://gitlab.com/hanfy1971/plugin/-/raw/main/ELISATPANEL/installer-new.sh -O - | /bin/sh"),
         ("AjPanel Custom Menu All Panels", "wget https://dreambox4u.com/emilnabil237/plugins/ajpanel/emil-panel-all.sh -O - | /bin/sh"),
         ("Panel Lite By Emil Nabil", "wget https://dreambox4u.com/emilnabil237/plugins/ajpanel/new/emil-panel-lite.sh -O - | /bin/sh"),
